@@ -12,3 +12,5 @@ This project investigates whether the dominance of English has pulled other lang
 In other words, are German, Spanish, and Japanese concepts becoming more English?
 
 Anglepull is a Python pipeline that measures this cross-lingual phenomena over time using neural word embeddings.
+
+Supervisor: Amir Aly
