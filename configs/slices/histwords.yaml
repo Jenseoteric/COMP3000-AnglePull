@@ -1,0 +1,37 @@
+source: histwords
+defaults:
+  origin: native
+  lowercase: true
+
+slices:
+  - {
+      id: de_1900s_histwords,
+      language: de,
+      period: 1900s,
+      decade: 1900,
+      raw_dir: data/raw/histwords/ger/sgns,
+    }
+
+  - {
+      id: de_1990s_histwords,
+      language: de,
+      period: 1990s,
+      decade: 1990,
+      raw_dir: data/raw/histwords/ger/sgns,
+    }
+
+  - {
+      id: en_1900s_histwords,
+      language: en,
+      period: 1900s,
+      decade: 1900,
+      raw_dir: data/raw/histwords/eng/sgns,
+    }
+
+  - {
+      id: en_1990s_histwords,
+      language: en,
+      period: 1990s,
+      decade: 1990,
+      raw_dir: data/raw/histwords/eng/sgns,
+    }
